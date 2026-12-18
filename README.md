@@ -4,7 +4,7 @@ Developer from Georgia 🇬🇪 building web apps with **React** and **Node.js**
 
 - 🎯 Currently: building full-stack apps with React, Express and MongoDB
 - 🤝 Open to: internships, freelance work and team projects
-- 📫 Reach me: sandroparuna@gmail.com · [LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE)
+- 📫 Reach me: sandroparuna@gmail.com · [LinkedIn](https://www.linkedin.com/in/sandro-paruna-603a052ab)
 
 ## Tech
 
